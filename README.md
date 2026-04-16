@@ -5,6 +5,10 @@ An end-to-end Python system for:
 * 📄 Extracting fatigue data from scientific PDFs
 * 📊 Predicting fatigue life using survival models
 * fatigue life -material life span under cyclic loadings
+* UI of Model : Result
+* <img width="877" height="546" alt="image" src="https://github.com/user-attachments/assets/92a3264c-b0d5-40ed-bd22-a892c49038fa" />
+
+<img width="1041" height="560" alt="image" src="https://github.com/user-attachments/assets/60ea1ce0-197b-40c5-88d3-373b1db4ffd7" />
 
 ---
 
