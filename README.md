@@ -1,9 +1,10 @@
-# 🚀 Fatigue Data Extraction & HEA Fatigue Life Prediction
+# 🚀 Fatigue Data Extraction & HEA Fatigue Life Prediction(High entrophy alloys ->Elements which are having different elements concentration)-Used in automobiles,aerospace etc.. 
 
 An end-to-end Python system for:
 
 * 📄 Extracting fatigue data from scientific PDFs
 * 📊 Predicting fatigue life using survival models
+* fatigue life -material life span under cyclic loadings
 
 ---
 
